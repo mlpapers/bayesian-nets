@@ -1,11 +1,3 @@
----
-title: "Bayesian Networks"
-aliases: ["Bayesian nets", "Probabilistic graphical models", "Bayes nets"]
-tags:
-  - bayesian
-  - probabilistic
-  - graphical-models
----
 # Bayesian networks
 > Bayesian network is a probabilistic graphical model (a type of statistical model) that represents a set of variables and their conditional dependencies via a directed acyclic graph (DAG) ([Wiki](https://en.wikipedia.org/wiki/Bayesian_network)
 
