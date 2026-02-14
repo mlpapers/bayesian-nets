@@ -1,3 +1,11 @@
+---
+title: "Bayesian Networks"
+aliases: ["Bayesian nets", "Probabilistic graphical models", "Bayes nets"]
+tags:
+  - bayesian
+  - probabilistic
+  - graphical-models
+---
 # Bayesian networks
 > Bayesian network is a probabilistic graphical model (a type of statistical model) that represents a set of variables and their conditional dependencies via a directed acyclic graph (DAG) ([Wiki](https://en.wikipedia.org/wiki/Bayesian_network)
 
@@ -55,7 +63,7 @@ Estimation of the parameters of the global distribution with known graph structu
 - **Monte-Carlo Method**
 - **Gaussian approximation**
 
-### Packages
+## Software
 - **R**
   - Package: abn ([CRAN](https://cran.r-project.org/web/packages/abn/index.html), [Paper](https://arxiv.org/pdf/1911.09006.pdf))
   - Package: bnlearn ([Homepage](https://www.bnlearn.com/), [Paper](https://arxiv.org/pdf/0908.3817.pdf))
@@ -66,3 +74,8 @@ Estimation of the parameters of the global distribution with known graph structu
 - **Julia**
   - Package: BayesNets.jl ([Code](https://github.com/sisl/BayesNets.jl))
 
+
+## Related Topics
+- [Bayesian Inference](https://mlpapers.org/bayesian-inference/)
+- [Causal Inference](https://mlpapers.org/causal-inference/)
+- [Models](https://mlpapers.org/models/)
