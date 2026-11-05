@@ -67,4 +67,4 @@
 
 - [Bayesian Inference](https://mlpapers.org/bayesian-inference/)
 - [Causal Inference](https://mlpapers.org/causal-inference/)
-- [Models](https://mlpapers.org/models/)
+- [Modeling](https://mlpapers.org/models/)
