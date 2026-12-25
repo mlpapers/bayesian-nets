@@ -1,5 +1,7 @@
 # Bayesian Networks
 
+A Bayesian network represents a joint distribution with a directed acyclic graph and local conditional distributions. Inferring a missing value with a known graph and learning the graph from observations pose different problems.
+
 ## Foundations and model families
 
 - **Mixed graphical models** - Models associations among qualitative and quantitative variables; characterizes decomposable cases. Covers graphs with directed and undirected edges, beyond ordinary Bayesian networks. [Lauritzen and Wermuth 1989](<https://doi.org/10.1214/aos/1176347003> "Graphical Models for Associations between Variables, some of which are Qualitative and some Quantitative; Ann. Statist.").
